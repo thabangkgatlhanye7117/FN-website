@@ -148,10 +148,11 @@ button:focus-visible {
     width: 80%;
   }
   .hero-description{
-    
+    display: flex;
+    flex-wrap: wrap;
     padding: 0 1rem;
     color: white;
-    width: 100%;
+    width: 80%;
     margin: 0;
     margin-bottom: 1rem;
     
