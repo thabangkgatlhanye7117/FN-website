@@ -3,12 +3,16 @@ const Hero = ()=>{
     <section className="hero-section">
         <div className="hero-container">
            <div className="hero-text">
-            <h2>RARE</h2>
-            <h2>TIMELESS</h2>
-            <h2>CLASSICS</h2>
-            <h2>RARE</h2>
-            <h2>TIMELESS</h2>
-            <h2>CLASSICS</h2>
+              <div className="hero-text-track">
+                <div className="hero-text-content">
+                    <h2>RARE</h2>
+                    <h2>TIMELESS</h2>
+                    <h2>CLASSICS</h2>
+                    <h2>RARE</h2>
+                    <h2>TIMELESS</h2>
+                    <h2>CLASSICS</h2>
+                </div>
+              </div>
            </div>
            <p className="hero-description">
                 A destination for true fans seeking authentic<br/>

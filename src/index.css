@@ -134,21 +134,32 @@ button:focus-visible {
   }
   .hero-container{
     position:absolute;
-    bottom: 5px;
+    bottom: 10px;
     width: 100%;
     overflow: hidden;
     
 
   }
   .hero-text{
+    
+    overflow: hidden;
+    color: white;
+    width: 100%;
+    
+  }
+  .hero-text-track{
+    display: flex;
+    white-space: nowrap;
+    animation: scrollLeft 15s linear infinite;
+  }
+  .hero-text-content{
     display: flex;
     gap: 30px;
+  }
+  .hero-text-content h2{
     white-space: nowrap;
-    animation: scrollLeft 10s linear infinite;
-    color: white;
-    justify-content: space-between;
-    width: max-content;
-    margin: 0 1rem;
+    margin: 0;
+    padding: 0 1rem;
   }
 
 
@@ -157,7 +168,7 @@ button:focus-visible {
       transform: translateX(100%);
     }
     100% {
-      tranform: translateX(-100%)}
+      transform: translateX(-100%)}
   }
   .hero-description{
     display: flex;
