@@ -5,12 +5,12 @@ const Hero = ()=>{
            <div className="hero-text">
               <div className="hero-text-track">
                 <div className="hero-text-content">
-                    <h2>RARE</h2>
-                    <h2>TIMELESS</h2>
-                    <h2>CLASSICS</h2>
-                    <h2>RARE</h2>
-                    <h2>TIMELESS</h2>
-                    <h2>CLASSICS</h2>
+                    <h1>RARE</h1>
+                    <h1>TIMELESS</h1>
+                    <h1>CLASSICS</h1>
+                    <h1>RARE</h1>
+                    <h1>TIMELESS</h1>
+                    <h1>CLASSICS</h1>
                 </div>
               </div>
            </div>

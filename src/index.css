@@ -134,14 +134,14 @@ button:focus-visible {
   }
   .hero-container{
     position:absolute;
-    bottom: 25px;
+    bottom: 50px;
     width: 100%;
     overflow: hidden;
     
 
   }
   .hero-text{
-    
+    margin-bottom: 1rem;
     overflow: hidden;
     color: white;
     width: 100%;
@@ -156,7 +156,7 @@ button:focus-visible {
     display: flex;
     gap: 30px;
   }
-  .hero-text-content h2{
+  .hero-text-content h1{
     white-space: nowrap;
     margin: 0;
     padding: 0 1rem;
