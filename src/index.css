@@ -51,8 +51,8 @@ button:focus-visible {
 }
 
  /*add shadow header*/
-  .shadow-header{
-    box-shadow: 0 1px 16px hsla(0, 0%, 0%, 0.12);
+  .shadow{
+    box-shadow: 0 4px 12px hsla(0, 0%, 0%, 0.02);
   }
 
   /*Header*/
@@ -84,9 +84,14 @@ button:focus-visible {
  }
 
  .toggle-button{
+  font-size: 1.5rem;
+  text-align: center;
+  place-content: center;
   width: 36px;
   height: 36px;
-  background-color:black;
+  color: black;
+  
+  
  }
 
   .logo-container{
@@ -200,5 +205,36 @@ button:focus-visible {
     padding: 1rem;
     
   }
+  .slider-wrapper{
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 2rem;
+  }
+
+  .card-slider{
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .card{
+    background-color: grey;
+    min-width: 200px;
+    height: 300px;
+    /*
+    background-size:cover ;
+    background-position: center;
+    */
+    border-radius: 15px;
+    position: relative;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    padding: 1.1rem;
+  }
+  
+
     
 

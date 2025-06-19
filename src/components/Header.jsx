@@ -17,7 +17,7 @@ const Header = ()=>{
 
         </div>
         <div className="toggle-button">
-             {/*hamburger icon */}
+             <i className="ri-menu-line"></i>
         </div>
         
     </nav>
