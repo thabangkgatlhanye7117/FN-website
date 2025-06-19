@@ -134,7 +134,7 @@ button:focus-visible {
   }
   .hero-container{
     position:absolute;
-    bottom: 10px;
+    bottom: 25px;
     width: 100%;
     overflow: hidden;
     
