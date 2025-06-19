@@ -174,10 +174,11 @@ button:focus-visible {
     display: flex;
     flex-wrap: wrap;
     margin: 0;
-    margin-left: 1rem ;
+    justify-content: center;
     color: white;
     width: 100%;
-    margin-bottom: 1rem;
+    font-size: 1rem;
+    width: 100%;
     
   }
 
