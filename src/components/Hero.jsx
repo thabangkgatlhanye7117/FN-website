@@ -15,18 +15,16 @@ const Hero = ()=>{
               </div>
            </div>
            <p className="hero-description">
-                A destination for true fans seeking authentic<br/>
-                fottball jerseys from football's most<br/>
-                unforgettable moments.
+                A destination for true fans seeking authentic
+                <span className="hero-description-span-1">football jerseys from football's most</span>
+                <span  className="hero-description-span-2" >unforgettable moments.</span>
            </p>
-           <div className="hero-buttons">
-             <button className="contact-button">
-              Chat with us!
-             </button>
-              <button className="scroll-button">
-              Scroll down
-             </button>
-           </div>
+           
+           
+            <button className="scroll-button">
+              Scroll Down
+            </button>
+           
         </div>
 
     </section>
