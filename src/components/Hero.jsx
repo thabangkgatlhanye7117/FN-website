@@ -6,6 +6,9 @@ const Hero = ()=>{
             <h2>RARE</h2>
             <h2>TIMELESS</h2>
             <h2>CLASSICS</h2>
+            <h2>RARE</h2>
+            <h2>TIMELESS</h2>
+            <h2>CLASSICS</h2>
            </div>
            <p className="hero-description">
                 A destination for true fans seeking authentic<br/>
