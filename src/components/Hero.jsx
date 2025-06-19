@@ -21,8 +21,8 @@ const Hero = ()=>{
            </p>
            
            
-            <button className="scroll-button">
-              Scroll Down
+            <button className="shop-button">
+              Shop Now!
             </button>
            
         </div>
