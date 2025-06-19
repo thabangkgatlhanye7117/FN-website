@@ -38,6 +38,7 @@ const FeaturedProducts = ()=>{
                 ))}
               </div>
            </div>
+           <div className="collaborations"></div>
          </div>
 
       

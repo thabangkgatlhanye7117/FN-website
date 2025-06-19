@@ -22,6 +22,7 @@ body {
   margin: 0;
   width: 100%;
   height: 100%;
+  background-color: whitesmoke;
   
 }
 
@@ -199,10 +200,10 @@ button:focus-visible {
   .featured-products-section{
     background-color: whitesmoke;
     width: 100%;
-    height: 100vh;
+    height: 800px;
   }
-  .featured-products-container{
-    padding: 1rem;
+  .featured-products-heading{
+    margin-left: 1rem;
     
   }
   .slider-wrapper{
@@ -220,7 +221,7 @@ button:focus-visible {
 
   .card{
     background-color: grey;
-    min-width: 200px;
+    min-width: 240px;
     height: 300px;
     /*
     background-size:cover ;
@@ -234,6 +235,17 @@ button:focus-visible {
     align-items: flex-end;
     overflow: hidden;
     padding: 1.1rem;
+  }
+  .collaborations{
+    margin-top: 1.5rem;
+    width: 100%;
+    height: 300px;
+    background-color: grey;
+  }
+
+  .events-section{
+    width: 100%;
+    height: 100vh;
   }
   
 
