@@ -4,7 +4,7 @@ const StoreBanner = () => {
   const [visible, setVisible] = useState(true);
 
   const whatsappNumber = '27731943943';
-  const whatsappLink = `https://wa.me/${whatsappNumber}`;
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=Bumie%20if%20are%20reading%20this%20then%20I%20love%20you`;
 
   if (!visible)return null;
 
