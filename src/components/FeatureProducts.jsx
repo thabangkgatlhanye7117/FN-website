@@ -39,7 +39,20 @@ const FeaturedProducts = ()=>{
               </div>
            </div>
            <div className="milan-collab">
-                
+                <div className="collab-content">
+                    <p>
+                        AC Milan X Off-White
+                    </p>
+                     <button className="read-more">Read More</button>
+                </div>
+           </div>
+            <div className="kasi-flavor-collab">
+                <div className="collab-content">
+                    <p>
+                      Kasi Flavour X Bafana 1992
+                    </p>
+                    <button className="read-more">Read More</button>
+                </div>
            </div>
          </div>
 
