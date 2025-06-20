@@ -1,7 +1,8 @@
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Events from './components/Events'
-import FeaturedProducts from './components/FeatureProducts'
+import FeatureProducts from './components/FeatureProducts'
+import StoreBanner from './components/StoreBanner'
 import './index.css'
 
 function Layout() {
@@ -13,10 +14,11 @@ function Layout() {
 
             <header>
                 <Header/>
+                <StoreBanner/>
             </header>
             <main>
                <Hero/>
-               <FeaturedProducts/>
+               <FeatureProducts/>
                <Events/>
             </main>
             <footer>
