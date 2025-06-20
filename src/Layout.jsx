@@ -14,9 +14,9 @@ function Layout() {
 
             <header>
                 <Header/>
-                <StoreBanner/>
             </header>
             <main>
+               <StoreBanner/>
                <Hero/>
                <FeatureProducts/>
                <Events/>
