@@ -1,15 +1,15 @@
 const cards = [
   {
-    image: '/',
+    image: '/fn-kasi-1.webp',
     buttonText: 'National'
   },
   
   {
-    image: '/',
+    image: '/fn-sundowns.webp',
     buttonText: 'Local'
   },
     {
-    image: '/',
+    image: '/fn-international.jpg',
     buttonText: 'International'
   }
 ];
@@ -38,7 +38,9 @@ const FeaturedProducts = ()=>{
                 ))}
               </div>
            </div>
-           <div className="collaborations"></div>
+           <div className="milan-collab">
+                
+           </div>
          </div>
 
       
