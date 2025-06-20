@@ -3,7 +3,7 @@ import React, {useState} from 'react';
 const StoreBanner = () => {
   const [visible, setVisible] = useState(true);
 
-  const whatsappNumber = '0731943943';
+  const whatsappNumber = '27731943943';
   const whatsappLink = `https://wa.me/${whatsappNumber}`;
 
   if (!visible)return null;
