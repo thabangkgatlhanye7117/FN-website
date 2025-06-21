@@ -3,6 +3,7 @@ import Hero from './components/Hero'
 import Events from './components/Events'
 import FeatureProducts from './components/FeatureProducts'
 import StoreBanner from './components/StoreBanner'
+import Footer from './components/Footer'
 import './index.css'
 
 function Layout() {
@@ -22,8 +23,7 @@ function Layout() {
                <Events/>
             </main>
             <footer>
-
-            
+                <Footer/>
             </footer>
 
         </body>

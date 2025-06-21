@@ -24,6 +24,7 @@ body {
   
 }
 
+
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
@@ -91,6 +92,15 @@ button:focus-visible {
   padding: 0;
   gap: 1rem ;
 
+ }
+ .nav-social-icon i{
+  color: black;
+  font-size: 1.5rem;
+ }
+ .nav-social-links{
+  display: flex;
+  justify-content: space-around;
+  padding: 0;
  }
  .list-item{
   font-size:1.2rem;
@@ -301,6 +311,9 @@ button:focus-visible {
     height: 100vh;
     margin-top: 100px;
   }
+  .events-heading{
+    margin-left: 1rem;
+  }
   
   .slider-container{
     position: relative;
@@ -404,6 +417,35 @@ button:focus-visible {
   @keyframes fadeIn {
     from {opacity: 0; tranform: translateY(-10px);}
     to {opacity: 1; transform: translateY(0);}
+  }
+
+  .footer{
+    display: grid;
+    margin-top: 80px;
+    place-items: center;
+    padding: 3rem;
+    color: whitesmoke;
+    background-color: black;
+  }
+  .footer-links{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    color: whitesmoke;
+  }
+  .footer-link a{
+    color: whitesmoke;
+    cursor: pointer;
+  }
+  .social-links{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    color: whitesmoke;
+  }
+  .social-link i{
+    color: whitesmoke;
+    font-size: 1.5rem;
   }
 
     

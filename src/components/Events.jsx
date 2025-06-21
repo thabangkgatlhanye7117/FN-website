@@ -1,8 +1,8 @@
 import React, {useState, useEffect, useRef} from 'react';
 
 const images = [
-  '/fn-event-1.webp',
-  '/fn-event-2.webp',
+  /*'/fn-event-1.webp',
+  '/fn-event-2.webp',*/
   '/fn-event-3.webp',
   '/fn-event-4.webp',
   '/fn-event-5.webp',
@@ -62,7 +62,7 @@ const Events = ()=>{
     return(
       <section className="events-section">
           <div className="events-container">
-            <h2 className="events-heading">Match-Day Events</h2>
+            <h2 className="events-heading">"Match-Day" Events</h2>
           </div>
           <div
            className="slider-container"

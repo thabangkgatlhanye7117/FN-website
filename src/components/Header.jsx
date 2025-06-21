@@ -38,6 +38,27 @@ const Header = ()=>{
               <a href={whatsappLink} className="whatsapp-btn" target='_blank' rel='noopener noreferrer'>
                   Order via WhatsApp
               </a>
+              <p>Follow Us</p>
+
+               <ul className="nav-social-links">
+
+                    <li>
+                        <a href="" className="nav-social-icon">
+                           <i className="ri-instagram-line " ></i>
+                        </a>
+                    </li>
+                    <li>
+                       <a href="" className="nav-social-icon">
+                          <i className="ri-twitter-x-line "></i>
+                       </a>
+                    </li>
+                    <li>
+                      <a href="" className="nav-social-icon">
+                          <i className="ri-whatsapp-line "></i>
+                      </a>
+                    </li>
+
+              </ul>
               <div className="close-button" onClick={closeMenu}>
                 <i className="ri-close-circle-line"></i>
               </div>
