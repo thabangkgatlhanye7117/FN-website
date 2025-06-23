@@ -1,4 +1,5 @@
 import { useState } from "react"
+import {Link} from 'react-router-dom'
 
 const Header = ()=>{
   const [menuVisible, setMenuVisible] = useState(false)
@@ -24,9 +25,9 @@ const Header = ()=>{
 
               
               <ul className="nav-list">
-                   <li className="list-item"><a>Home</a></li>
+                   <Link to='/'><li className="list-item" onClick={closeMenu}>Home</li></Link>
                    <li className="list-item"><a>Shop</a></li>
-                   <li className="list-item"><a>About</a></li>
+                   <Link to='about'><li className="list-item"  onClick={closeMenu}>About</li></Link>
                    <li className="list-item"><a>Events</a></li>
               </ul>
               <img src="/fn-logo.png" alt="fn-logo" className="fn-logo" />

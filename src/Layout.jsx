@@ -1,9 +1,6 @@
 import Header from './components/Header'
-import Hero from './components/Hero'
-import Events from './components/Events'
-import FeatureProducts from './components/FeatureProducts'
-import StoreBanner from './components/StoreBanner'
 import Footer from './components/Footer'
+import {Outlet} from 'react-router-dom'
 import './index.css'
 
 function Layout() {
@@ -16,12 +13,7 @@ function Layout() {
             <header>
                 <Header/>
             </header>
-            <main>
-               <StoreBanner/>
-               <Hero/>
-               <FeatureProducts/>
-               <Events/>
-            </main>
+                <Outlet/>
             <footer>
                 <Footer/>
             </footer>
