@@ -28,7 +28,7 @@ const Header = ()=>{
                    <Link to='/'><li className="list-item" onClick={closeMenu}>Home</li></Link>
                    <li className="list-item"><a>Shop</a></li>
                    <Link to='about'><li className="list-item"  onClick={closeMenu}>About</li></Link>
-                   <li className="list-item"><a>Events</a></li>
+                   <Link to='events'><li className="list-item">Events</li></Link>
               </ul>
               <img src="/fn-logo.png" alt="fn-logo" className="fn-logo" />
               <p className="nav-text"> Secure your team's jersey and pull up for an 
