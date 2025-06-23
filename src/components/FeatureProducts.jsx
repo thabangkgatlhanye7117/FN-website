@@ -1,7 +1,7 @@
 const cards = [
   {
     image: '/fn-kasi-1.webp',
-    buttonText: 'National'
+    buttonText: 'Collabs'
   },
   
   {
@@ -9,8 +9,8 @@ const cards = [
     buttonText: 'Local'
   },
     {
-    image: '/fn-international.jpg',
-    buttonText: 'International'
+    image: '/fn-classic.webp',
+    buttonText: 'Classics'
   }
 ];
 
