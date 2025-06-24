@@ -524,10 +524,12 @@ button:focus-visible {
   /*Events Page*/
   .events-page-section{
     padding: 1rem;
+    overflow:hidden;
   }
   .events-page-container{
     margin-top: 100px;
     margin-bottom:1rem ;
+    overflow: hidden;
 
   }
   .events-page-img-container{
