@@ -9,12 +9,11 @@ const ReadMoreAc = ()=>{
              <div className="ac-milan-info">
               <h3>AC Milan X Off-White 2024</h3>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                 Culpa labore mollitia nulla recusandae, autem illo totam nam animi
-                  dolore ab quibusdam, iste sapiente, ipsum distinctio maxime a accusantium!
-                   Sint enim optio iusto minima, ipsum dolorem quas fugiat sed esse praesentium
-                    consequuntur saepe cum? 
-                Quibusdam reiciendis nulla, incidunt consequuntur eligendi reprehenderit.
+                "PUMA, AC Milan, and OFF-White unveiled the highly anticipated AC Milan x OFF -White
+                2025 kit. More than a fusion of football and fashion, it is a celebration of the transformative
+                power of dreams. This exclusive collection channels the spirit of 1963, the year AC Milan 
+                secured its first European Cup title, a time when the world was driven by dreams of progress, ignited
+                 by MLK's powerful call for social justice and equality."
                 </p>
              </div>
            </div>

@@ -126,6 +126,7 @@ button:focus-visible {
   width: 36px;
   height: 36px;
   color: black;
+  cursor: pointer;
   
   
  }
@@ -504,6 +505,10 @@ button:focus-visible {
       border: none;
       width: 150px;
       height: 40px;
+  }
+  .about-btn a{
+    color: white;
+
   }
   .fn-overview{
     font-family: 'Anton', sans-serif;

@@ -1,4 +1,10 @@
 const About = ()=>{
+
+
+   
+  const whatsappNumber = '27731943943';
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hey%20there%20I'm%20interested%20in%20placing%20an%20order.`;
+
   return(
     <section className="about-section">
        <div className="about-container">
@@ -20,9 +26,11 @@ const About = ()=>{
               you're a lifelong supporter or a new enthusiast, our passion ensures every shirt
               tells a story worth remembering.
              </p>
-             <h4>Reach Out to Find out More.</h4>
+             <h4>Reach out to find out more.</h4>
              <button className="about-btn">
-               WhatsApp Us
+               
+               <a href={whatsappLink} target='_blank' rel='noopener noreferrer'>WhatsApp Us</a>
+               
              </button>
           </div>
        </div>
