@@ -1,5 +1,20 @@
-import {Link} from 'react-router-dom'
+import {Link} from 'react-router-dom';
+import React, { useEffect } from 'react';
+
 const Hero = ()=>{
+
+  const useEffect(() => {
+    const setVh = () => {
+      const vh = window.innerHeight * 0.01
+
+      document.documentElement.style.setProperty('--vh', `${vh}px`)
+    }
+
+    setVh()
+    window.addEventListener('resize', setVh())
+
+    return () => window.removeEventListener('resize', setVh)
+  }, [])
   return (
     <section className="hero-section">
          <div className="video-container">
@@ -9,6 +24,9 @@ const Hero = ()=>{
                 muted
                 loop
                 preload='auto'
+                playsInline
+                diablePictureInPicture
+                controlsList='nodownload nofullscreen noremoteplayback'
                 className='hero-video'
              />
             </div>
