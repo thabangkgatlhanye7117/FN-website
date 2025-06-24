@@ -7,14 +7,8 @@ const ShopPage = () => {
 
   return(
     <section className="shop-section">
-    <div className="shop-container">
-      <video     
-         src='/fn-video.mp4'
-         autoPlay
-         muted
-         preload='auto'
-         className='fn-video'
-      />
+    <div className="shop-image-container">
+     <img src="/fn-hero-1.jpg" alt="" className="shop-image" />
     </div>
     <div className="shop-text">
        <h2>UNDER CONSTRUCTION..</h2>

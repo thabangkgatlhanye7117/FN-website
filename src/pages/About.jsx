@@ -3,7 +3,7 @@ const About = ()=>{
     <section className="about-section">
        <div className="about-container">
           <div className="about-image-container">
-             <img src="/fn-cr7.jpg" alt="football-nostalgia" className="about-image" />
+             <img src="/fn-international.jpg" alt="football-nostalgia" className="about-image" />
           </div>
           <div className="fn-about">
              <h4>About</h4>
@@ -20,6 +20,10 @@ const About = ()=>{
               you're a lifelong supporter or a new enthusiast, our passion ensures every shirt
               tells a story worth remembering.
              </p>
+             <h4>Reach Out to Find out More.</h4>
+             <button className="about-btn">
+               WhatsApp Us
+             </button>
           </div>
        </div>
     </section>
