@@ -30,9 +30,11 @@ const FeaturedProducts = ()=>{
                    key={index} 
                    style={{backgroundImage:`url(${card.image})`}}
                    >
+                    <Link to='shop'>
                     <button className="card-button">
                       {card.buttonText}
                     </button>
+                    </Link>
 
                    </div>
 

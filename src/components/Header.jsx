@@ -44,17 +44,17 @@ const Header = ()=>{
                <ul className="nav-social-links">
 
                     <li>
-                        <a href="" className="nav-social-icon">
+                        <a href="https://www.instagram.com/football_nostalgia_2025?igsh=MXI3d3R6cmNoNDdjcA==" className="nav-social-icon">
                            <i className="ri-instagram-line " ></i>
                         </a>
                     </li>
                     <li>
-                       <a href="" className="nav-social-icon">
-                          <i className="ri-twitter-x-line "></i>
+                       <a href="mailto: footballnostalgia25@gmail.com" className="nav-social-icon">
+                          <i className="ri-mail-line "></i>
                        </a>
                     </li>
                     <li>
-                      <a href="" className="nav-social-icon">
+                      <a href={whatsappLink} className="nav-social-icon"  target='_blank' rel='noopener noreferrer'>
                           <i className="ri-whatsapp-line "></i>
                       </a>
                     </li>

@@ -1,3 +1,4 @@
+import {Link} from 'react-router-dom'
 const Hero = ()=>{
   return (
     <section className="hero-section">
@@ -32,9 +33,11 @@ const Hero = ()=>{
            </p>
            
            
-            <button className="shop-button">
-              Shop Now!
-            </button>
+            <Link to='shop'>
+                <button className="shop-button">
+                  Shop Now!
+                </button>
+            </Link>
            
         </div>
 

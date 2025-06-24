@@ -1,7 +1,7 @@
 import {Link} from 'react-router-dom'
 const Footer = ()=>{
 
-    const whatsappNumber = '27731943943';
+  const whatsappNumber = '27731943943';
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hey%20there%20I'm%20interested%20in%20placing%20an%20order.`;
   return(
     <div className="footer">
@@ -26,14 +26,14 @@ const Footer = ()=>{
                 </a>
             </li>
             <li className="social-link">
-                <a href={whatsappLink} className="social-link">
+                <a href={whatsappLink} className="social-link"  target='_blank' rel='noopener noreferrer'>
                    <i className="ri-whatsapp-line"></i>
                 </a>
             </li>
 
        </ul>
        <p> &copy; 2025 Football Nostalgia. All Rights</p>
-       <p> POWERED BY BULLASOFT.</p>
+       <p> POWERED BY <a href='https://bullasoft.vercel.app' className='bullasoft-link'>BULLASOFT.</a></p>
 
     </div>
   )
