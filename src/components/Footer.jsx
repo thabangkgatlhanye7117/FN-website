@@ -1,12 +1,15 @@
 import {Link} from 'react-router-dom'
 const Footer = ()=>{
+
+    const whatsappNumber = '27731943943';
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hey%20there%20I'm%20interested%20in%20placing%20an%20order.`;
   return(
     <div className="footer">
        <h3 className="footer-header">QUICK LINKS</h3>
        <ul className="footer-links">
          <Link to='/'><li className="footer-link"><a>HOME</a></li></Link> 
          <Link to='about'><li className="footer-link"><a>ABOUT</a></li></Link>
-          <Link><li className="footer-link"><a>SHOP</a></li></Link>
+          <Link to='shop'><li className="footer-link"><a>SHOP</a></li></Link>
           <Link to='events'><li className="footer-link"><a>EVENTS</a></li></Link>
        </ul>
 
@@ -18,12 +21,12 @@ const Footer = ()=>{
                 </a>
             </li>
             <li className="social-link">
-                <a href="" className="social-link">
-                   <i className="ri-twitter-x-line"></i>
+                <a href="mailto: footballnostalgia25@gmail.com" className="social-link">
+                   <i className="ri-mail-line"></i>
                 </a>
             </li>
             <li className="social-link">
-                <a href="" className="social-link">
+                <a href={whatsappLink} className="social-link">
                    <i className="ri-whatsapp-line"></i>
                 </a>
             </li>
