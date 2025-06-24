@@ -7,7 +7,7 @@ const ReadMoreAc = ()=>{
               <img src="fn-image-1.webp" alt="" className="ac-milan-img" />
              </div>
              <div className="ac-milan-info">
-              <h3>AC Milan X Off-White 2024</h3>
+              <h3>AC Milan X Off-White 2025</h3>
               <p>
                 "PUMA, AC Milan, and OFF-White unveiled the highly anticipated AC Milan x OFF -White
                 2025 kit. More than a fusion of football and fashion, it is a celebration of the transformative

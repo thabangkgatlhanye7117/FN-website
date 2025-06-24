@@ -459,9 +459,10 @@ button:focus-visible {
   }
   .footer-links{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     width: 100%;
     color: whitesmoke;
+    padding: 0;
   }
   .footer-link a{
     color: whitesmoke;
@@ -472,9 +473,10 @@ button:focus-visible {
   }
   .social-links{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     width: 100%;
     color: whitesmoke;
+    padding: 0;
   }
   .social-link i{
     color: whitesmoke;
