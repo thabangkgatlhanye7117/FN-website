@@ -10,7 +10,9 @@ const StoreBanner = () => {
 
   return(
     <div className="banner-container">
-        <button className="close-btn" onClick={()=> setVisible(false)}>X</button>
+        <button className="close-btn" onClick={()=> setVisible(false)}>
+          <i className="ri-close-circle-line"></i>
+        </button>
         <h1 className="animated-text">Online Store Under Construction🚧</h1>
         <p className="sub-text">But you can still secure your jersey👇</p>
         <a href={whatsappLink} className="whatsapp-btn" target='_blank' rel='noopener noreferrer'>

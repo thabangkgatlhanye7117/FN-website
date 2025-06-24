@@ -70,6 +70,7 @@ button:focus-visible {
   height: 30px;
   z-index: 50;
   position: fixed;
+  background: transparent;
   
   
 
@@ -81,7 +82,7 @@ button:focus-visible {
   width: 100%;
   height: 100%;
   padding: 1rem;
-  background-color: whitesmoke;
+  background-color: transparent;
 
  }
 
@@ -171,14 +172,21 @@ button:focus-visible {
 
   .hero-section{
     position: relative;
-    background-image: url('/fn-image-1.webp');
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
     width: 100%;
     height: 100vh;
-    
-    
+  
+  }
+  .hero-video{
+    position:absolute ;
+    top:50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
   }
   .hero-container{
     position:absolute;
@@ -187,20 +195,25 @@ button:focus-visible {
     height: 250px;
     overflow: hidden;
     text-align: center;
+    z-index: 1;
     
-
+  
   }
+  
+  
   .hero-text{
     margin-bottom: 1rem;
     overflow: hidden;
     color: white;
     width: 100%;
+    margin-top: 1.5rem;
     
   }
   .hero-text-track{
     display: flex;
     white-space: nowrap;
     animation: scrollLeft 15s linear infinite;
+    margin-top: 1rem;
   }
   .hero-text-content{
     display: flex;
@@ -210,6 +223,8 @@ button:focus-visible {
     white-space: nowrap;
     margin: 0;
     padding: 0 1rem;
+    font-size: 2rem;
+    font-family: 'Poppin', sans-serif;
   }
 
 
@@ -318,6 +333,7 @@ button:focus-visible {
   .slider-container{
     position: relative;
     width: 100%;
+    height: 550px;
     max-width: 600px;
     margin: auto;
     overflow: hidden;
@@ -451,6 +467,9 @@ button:focus-visible {
   .about-section{
     padding: 1rem;
   }
+  .fn-about h4{
+    font-weight: 100;
+  }
   .about-container{
     margin-top: 100px;
   }
@@ -460,11 +479,17 @@ button:focus-visible {
   .about-image{
     object-fit: cover;
     width: 100%;
-    height: 100px;
+    height: 280px;
 
   }
   .fn-overview{
+    font-family: 'Anton', sans-serif;
     width: 80%;
+  }
+  .fn-about p{
+   color:grey;
+   line-height: 1.5rem;
+
   }
   /*Events Page*/
   .events-page-section{
@@ -483,5 +508,40 @@ button:focus-visible {
     width: 100%;
     height: 100%;
     }
+    .kasi-section{
+      padding: 1rem;
+    }
+    .kasi-container{
+      padding-top: 100px;
+    }
+    .kasi-image-container{
+      height:70vh;
+    }
+    .kasi-img{
+      object-fit: cover;
+      width:100% ;
+      height:100% ;
+    }
+    .ac-milan-section{
+      padding: 1rem;
+    }
+    .ac-milan-container{
+      padding-top:100px ;
+    }
+    .ac-milan-image-container{
+      height: 70vh;
+    }
+    .ac-milan-img{
+      object-fit: cover;
+      width:100% ;
+      height:100% ;
+    }
+    /*shop Page*/
+
+    .shop-container{
+      
+      padding: 1rem;
+    }
+
     
 

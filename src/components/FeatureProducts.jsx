@@ -1,3 +1,4 @@
+import {Link} from 'react-router-dom'
 const cards = [
   {
     image: '/fn-kasi-1.webp',
@@ -43,7 +44,7 @@ const FeaturedProducts = ()=>{
                     <p>
                         AC Milan X Off-White
                     </p>
-                     <button className="read-more">Read More</button>
+                     <Link to='readMoreAc'><button className="read-more">Read More</button></Link>
                 </div>
            </div>
             <div className="kasi-flavor-collab">
@@ -51,7 +52,7 @@ const FeaturedProducts = ()=>{
                     <p>
                       Kasi Flavour X Bafana 1992
                     </p>
-                    <button className="read-more">Read More</button>
+                    <Link to='readMoreKasi'><button className="read-more">Read More</button></Link>
                 </div>
            </div>
          </div>

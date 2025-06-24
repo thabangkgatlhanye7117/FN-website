@@ -3,7 +3,7 @@ const About = ()=>{
     <section className="about-section">
        <div className="about-container">
           <div className="about-image-container">
-             <img src="/fn-logo.png" alt="football-nostalgia" className="about-image" />
+             <img src="/fn-cr7.jpg" alt="football-nostalgia" className="about-image" />
           </div>
           <div className="fn-about">
              <h4>About</h4>

@@ -1,7 +1,18 @@
 const Hero = ()=>{
   return (
     <section className="hero-section">
+         <div className="video-container">
+             <video     
+                src='/fn-video.mp4'
+                autoPlay
+                muted
+                loop
+                preload='auto'
+                className='hero-video'
+             />
+            </div>
         <div className="hero-container">
+          
            <div className="hero-text">
               <div className="hero-text-track">
                 <div className="hero-text-content">

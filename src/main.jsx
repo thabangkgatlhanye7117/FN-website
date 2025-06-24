@@ -4,6 +4,9 @@ import {createBrowserRouter, RouterProvider} from 'react-router-dom'
 import HomePage from './pages/HomePage'
 import About from './pages/About'
 import EventsPage from './pages/EventsPage'
+import ReadMoreAc from './pages/ReadMoreAc'
+import ReadMoreKasi from './pages/ReadMoreKasi'
+import ShopPage from './pages/ShopPage'
 import './index.css'
 import Layout from './Layout'
 import 'remixicon/fonts/remixicon.css'
@@ -14,7 +17,10 @@ const router = createBrowserRouter([
         children: [
           {index: true, element: <HomePage/>},
           {path: 'about', element: <About/>},
-          {path: 'events', element: <EventsPage/>}
+          {path: 'events', element: <EventsPage/>},
+          {path: 'readMoreAc', element: <ReadMoreAc/>},
+          {path: 'readMoreKasi', element: <ReadMoreKasi/>},
+          {path: 'shop', element: <ShopPage/>}
         ]
       }
 
