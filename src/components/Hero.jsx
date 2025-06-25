@@ -25,7 +25,6 @@ const Hero = ()=>{
                 loop
                 preload='auto'
                 playsInline
-              
                 className='hero-video'
              />
             </div>

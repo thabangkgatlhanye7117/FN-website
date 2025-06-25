@@ -3,12 +3,13 @@ const EventsPage = ()=>{
     <section className="events-page-section">
         <div className="events-page-container">
           <h2>Match-Day Events</h2>
-           <div className="video-container">
+           <div className="events-video-container">
              <video     
                 src='/fn-video-2.mp4'
                 autoPlay
                 muted
                 loop
+                playsInline
                 preload='auto'
                 className='fn-video-2'
              />

@@ -556,6 +556,9 @@ button:focus-visible {
   .events-page-img-container{
     height:70vh ;
   }
+  .fn-video-2{
+    height: 100vh;
+  }
   .events-page-img{
     object-fit: cover;
     width: 100%;
