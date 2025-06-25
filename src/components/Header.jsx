@@ -17,6 +17,7 @@ const Header = ()=>{
 
 
   return (
+    <header>
     <nav className="nav-section">
         <div className="logo-container">
             <img src="/fn-logo.png" alt="fn-logo" className="fn-logo" />
@@ -70,6 +71,7 @@ const Header = ()=>{
         </div>
         
     </nav>
+    </header>
 
   )
 }

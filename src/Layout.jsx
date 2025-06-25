@@ -9,17 +9,17 @@ function Layout() {
 
   return (
     <>
-        <body>
+        
             <ScrollTop/>
-            <header>
+            
                 <Header/>
-            </header>
+            
                 <Outlet/>
-            <footer>
+            
                 <Footer/>
-            </footer>
+            
 
-        </body>
+        
      
       
     </>

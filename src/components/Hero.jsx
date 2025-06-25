@@ -10,8 +10,8 @@ const Hero = ()=>{
       document.documentElement.style.setProperty('--vh', `${vh}px`)
     };
 
-    setVh()
-    window.addEventListener('resize', setVh())
+    setVh();
+    window.addEventListener('resize', setVh)
 
     return () => window.removeEventListener('resize', setVh)
   }, [])
@@ -25,8 +25,7 @@ const Hero = ()=>{
                 loop
                 preload='auto'
                 playsInline
-                diablePictureInPicture
-                controlsList='nodownload nofullscreen noremoteplayback'
+              
                 className='hero-video'
              />
             </div>
