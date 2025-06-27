@@ -45,7 +45,7 @@ const ProductCard = ({product}) => {
           <h3>{product.name}</h3>
           <p>Size: {product.size}</p>
           <p className="price">{product.price}</p>
-          <div className="card-button">
+          <div className="shop-card-button">
              <a href={whatsappLink}>BUY</a>
           </div>
         </div>

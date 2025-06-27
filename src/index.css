@@ -597,7 +597,7 @@ button:focus-visible {
     /*Product Card*/
 
     .product-card{
-      width: 320px;
+      width: 350px;
       border-radius: 12px;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
       overflow:hidden;
@@ -611,7 +611,7 @@ button:focus-visible {
 
     .image-slider {
       position: relative;
-      height: 240px;
+      height: 300px;
     }
 
     .slider-img{
@@ -670,7 +670,7 @@ button:focus-visible {
       color: #ff4c60;
 
     }
-    .card-button{
+    .shop-card-button{
       display: grid;
       place-items: center;
       background-color: #1ebe57;
@@ -681,7 +681,7 @@ button:focus-visible {
       margin: auto;
       cursor: pointer;
     }
-    .card-button a{
+    .shop-card-button a{
       color: white;
     }
 

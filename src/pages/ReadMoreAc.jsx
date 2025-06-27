@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom"
+
 const ReadMoreAc = ()=>{
     return(
         <section className="ac-milan-section">
@@ -17,11 +17,9 @@ const ReadMoreAc = ()=>{
                  by MLK's powerful call for social justice and equality."
                 </p>
              </div>
-               <Link to='shop'>
-                    <button className="shop-button">
-                      Shop Now!
-                    </button>
-               </Link>
+             
+            
+               
            </div>
         </section>
 
