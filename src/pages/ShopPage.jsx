@@ -9,6 +9,12 @@ const ShopPage = () => {
 
   return(
     <section className="shop-section">
+        <h2 className="shop-heading">
+          WELCOME TO THE STORE.
+        </h2>
+        <p className="store-sub-heading">
+          Let's Find Something You'll Love!
+        </p>
         <div className="product-row">
           {products.map((product, i)=>(
             <ProductCard product={product} key={i}/>

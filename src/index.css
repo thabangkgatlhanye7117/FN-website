@@ -591,7 +591,12 @@ button:focus-visible {
       height:100% ;
     }
     /*shop Page*/
-
+    .shop-heading{
+      margin: 120px 1rem;
+    }
+    .shop-sub-heading{
+      margin: 0 1rem;
+    }
     
 
     /*Product Card*/
@@ -603,7 +608,7 @@ button:focus-visible {
       overflow:hidden;
       background: #fff;
       font-family: sans-serif;
-      margin: 100px auto;
+      margin: 2rem auto;
     }
     .product-row{
       padding: .5rem;
