@@ -12,7 +12,7 @@ const ShopPage = () => {
         <h2 className="shop-heading">
           WELCOME TO THE STORE.
         </h2>
-        <p className="store-sub-heading">
+        <p className="shop-sub-heading">
           Let's Find Something You'll Love!
         </p>
         <div className="product-row">

@@ -592,7 +592,9 @@ button:focus-visible {
     }
     /*shop Page*/
     .shop-heading{
-      margin: 120px 1rem;
+      margin-top: 120px;
+      margin-left: 1rem;
+      margin-bottom: 1rem;
     }
     .shop-sub-heading{
       margin: 0 1rem;
