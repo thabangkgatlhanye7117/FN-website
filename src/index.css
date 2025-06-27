@@ -592,30 +592,96 @@ button:focus-visible {
     }
     /*shop Page*/
 
-    .shop-image-container{
     
-      width: 100%;
-      height: 80vh;
-      overflow: hidden;
-    }
-    .shop-image{
-      object-fit: cover;
-      height: 100%;
-      width: 100%;
 
+    /*Product Card*/
+
+    .product-card{
+      width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      overflow:hidden;
+      background: #fff;
+      font-family: sans-serif;
+      margin: 100px auto;
     }
-    .shop-text{
+    .product-row{
+      padding: .5rem;
+    }
+
+    .image-slider {
+      position: relative;
+      height: 240px;
+    }
+
+    .slider-img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      user-select: none;
+    }
+
+    .badge{
+      position: absolute;
+      top: 10px;
+      left:10px;
+      background:#28a745;
+      color: white;
+      font-size: 0.75rem;
+      padding: 4px 8px;
+      border-radius: 8px;
+      text-transform: uppercase;
+      font-weight: bold;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      background: #ccc;
+      border-radius: 50%;
+    }
+
+    .dot.active {
+      background: #333;
+    }
+    .shop-card-info{
+      display: grid;
+      place-content: center;
+     
       padding: 1rem;
       text-align: center;
+    }
+    .shop-card-info h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    .shop-card-info .price{
+      font-weight: bold;
+      color: #ff4c60;
 
     }
-    .buy-button{
-      width: 180px;
-      height: 50px;
+    .card-button{
+      display: grid;
+      place-items: center;
       background-color: #1ebe57;
-      color: white;
+      border-radius: 1rem;
+      color:white;
+      width: 100px;
+      height: 30px;
+      margin: auto;
+      cursor: pointer;
     }
-    .buy-button a{
+    .card-button a{
       color: white;
     }
 

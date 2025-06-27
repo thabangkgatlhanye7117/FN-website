@@ -1,5 +1,6 @@
 
-
+import ProductCard from "../components/ProductCard";
+import products from "../data/products";
 const ShopPage = () => {
   
 
@@ -8,16 +9,11 @@ const ShopPage = () => {
 
   return(
     <section className="shop-section">
-    <div className="shop-image-container">
-     <img src="/fn-hero-1.jpg" alt="" className="shop-image" />
-    </div>
-    <div className="shop-text">
-       <h2>UNDER CONSTRUCTION..</h2>
-       <button className="buy-button">
-         <a href={whatsappLink} target='_blank' rel='noopener noreferrer'>BUY VIA WHATSAPP!</a>
-       </button>
-
-    </div>
+        <div className="product-row">
+          {products.map((product, i)=>(
+            <ProductCard product={product} key={i}/>
+          ))}
+        </div>
     </section>
   );
 };
