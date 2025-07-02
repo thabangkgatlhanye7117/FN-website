@@ -624,6 +624,7 @@ button:focus-visible {
       height: 30px;
       border: none;
       cursor: pointer;
+      padding-left: 1rem;
     }
     .event-form-input::placeholder{
       opacity: 1;

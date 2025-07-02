@@ -14,7 +14,7 @@ const EventRegistrationForm = () => {
     try {
 
 
-      await fetch('https://script.google.com/macros/s/AKfycbxEms0s0H0pIZ6wFyMj6fJYW-YEMxCI372SRUckz7cJjzGIVXcTAvyX-UMDoHhbpPj7/exec', {
+      await fetch('https://script.google.com/macros/s/AKfycbwKS5jVaFDuryDpmTp2kv37An1h0UhD2IMKokmou_Ez9t2Q6qm5XoMGVexcw6KcxsQSrw/exec', {
         method: 'POST',
         body: JSON.stringify(data),
         headers: {'Content-Type': 'application/json'},
