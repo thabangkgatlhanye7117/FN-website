@@ -20,7 +20,7 @@ const StoreBanner = () => {
           
            <Link to='event-form'>
                 <a href='' className="register-btn" >
-                  Register for Event.
+                  REGISTER FOR EVENT!
                 </a>
             </Link>
         </div>
