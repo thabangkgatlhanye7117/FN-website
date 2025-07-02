@@ -420,7 +420,6 @@ button:focus-visible {
   .banner-container{
     background-color: #000000;
     border-left: 5px solid #24ff07;
-    padding: 0 1rem ;
     text-align: center;
     font-size: .95rem;
     color: #856404;
