@@ -14,18 +14,31 @@ const EventRegistrationForm = () => {
     try {
 
 
-      await fetch('https://script.google.com/macros/s/AKfycbwKS5jVaFDuryDpmTp2kv37An1h0UhD2IMKokmou_Ez9t2Q6qm5XoMGVexcw6KcxsQSrw/exec', {
-        method: 'POST',
-        body: JSON.stringify(data),
-        headers: {'Content-Type': 'application/json'},
-      });
+      const params = new URLSearchParams(data);
 
+      const response = await fetch(
+
+        "https://script.google.com/macros/s/AKfycbwKS5jVaFDuryDpmTp2kv37An1h0UhD2IMKokmou_Ez9t2Q6qm5XoMGVexcw6KcxsQSrw/exec",
+        {
+          method:"POST",
+          body: params,
+        }
+      );
+
+      const result = await response.json();
+
+      if (result.success) {
       navigate('/thank-you');
-    } catch (err){
-      console.error('Error:', err);
-      alert('Submission Failed. Please try again.');
+
+    } else {
+      console.error('Error response from server:', result);
+      alert('Submission Failed. Please check your connection and try again.');
     }
-  };
+  } catch (err) {
+    console.error("Fetch error:", err);
+    alert("Submission failed. Please check connection and try again.");
+  }
+};
 
   return(
     <form ref={form} onSubmit={sendEmail} className='event-form'>
@@ -45,6 +58,7 @@ export default EventRegistrationForm
 
 {/*
   function doPost(e) {
+  try{
   const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("fn-match-day-2-form");
 
   const data = JSON.parse(e.postData.contents);
@@ -61,13 +75,24 @@ export default EventRegistrationForm
   Name: ${data.name}
   Surname: ${data.surname}
   Email: ${data.email}
-  Time: ${new Date().toLocalString()}
+  Time: ${new Date().toLocaleString()}
 
   `;
 
   MailApp.sendEmail("jacasizwe@gmail.com", "New Event Registration", emailBody);
   return ContentService.createTextOutput(JSON.stringify({ success: true})).setMimeType(
-    ContentService.MimeType.JSON
-  ).setHeader("Access-Control-Allow-Origin", "*");
+    ContentService.MimeType.JSON)
+  .setHeader("Access-Control-Allow-Origin", "*")
+  .setHeader("Access-Control-Allow-Methods", "POST", "OPTIONS")
+  .setHeader("Access-Control-Allow-Headers", "Content-Type");
+
+  }catch (err){
+    Logger.log(err);
+    return ContentService.createTextOutput(JSON.stringify({ success: false, error: err.message}))
+    .setMimeType(ContentService.MimeType.JSON)
+    .setHeader("Access-Control-Allow-Origin", "*");
+  }
   
+}
+
   */}
