@@ -42,3 +42,32 @@ const EventRegistrationForm = () => {
 };
 
 export default EventRegistrationForm
+
+{/*
+  function doPost(e) {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("fn-match-day-2-form");
+
+  const data = JSON.parse(e.postData.contents);
+
+  sheet.appendRow([
+    data.name,
+    data.surname,
+    data.email,
+    new Date()
+  ]);
+
+  const emailBody = `
+  New Event Registration:
+  Name: ${data.name}
+  Surname: ${data.surname}
+  Email: ${data.email}
+  Time: ${new Date().toLocalString()}
+
+  `;
+
+  MailApp.sendEmail("jacasizwe@gmail.com", "New Event Registration", emailBody);
+  return ContentService.createTextOutput(JSON.stringify({ success: true})).setMimeType(
+    ContentService.MimeType.JSON
+  ).setHeader("Access-Control-Allow-Origin", "*");
+  
+  */}
