@@ -30,9 +30,12 @@ const ProductCard = ({product}) => {
               <img src={product.images[index]} alt={product.name} className="slider-img" />
 
               {
-                  product.available && (
-                    <div className="badge">Available</div>
-                  )
+                  product.available ? (
+                    <div className="badge-available">Available</div>
+                  ):(
+                    <div className = "badge-sold">Sold</div>
+                  
+                )
               }
 
               <div className="dots">

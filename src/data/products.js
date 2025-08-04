@@ -4,7 +4,7 @@ const products = [
     name: 'AC Milan X OFF-White 2024/25 RED',
     size: 'LARGE FITS MEDUIM only',
     price: 'R4000.00',
-    available: true,
+    available: false,
     images: [
       '/acmilanxoff-white-1.jpg',
       '/acmilanxoff-white-2.jpg',
