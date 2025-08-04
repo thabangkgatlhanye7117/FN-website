@@ -4,6 +4,7 @@ import FeatureProducts from '../components/FeatureProducts'
 import StoreBanner from '../components/StoreBanner'
 
 const HomePage = ()=>{
+
   return(
 
             <main>
@@ -13,5 +14,6 @@ const HomePage = ()=>{
                <Events/>
             </main>
   )
+  
 }
 export default HomePage
