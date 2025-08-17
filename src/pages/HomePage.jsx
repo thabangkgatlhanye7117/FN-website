@@ -8,7 +8,7 @@ const HomePage = ()=>{
   return(
 
             <main>
-               <StoreBanner/>
+               {/* Store banner*/}
                <Hero/>
                <FeatureProducts/>
                <Events/>
