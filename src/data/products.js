@@ -23,7 +23,7 @@ const products = [
   {
     name: 'Brazil x Nike 06',
     size: ' MEDIUM',
-    price: 'R1199.99',
+    price: 'R1099.99',
     available: true,
     images: [
       '/brazil-10.webp',
@@ -35,7 +35,7 @@ const products = [
   {
     name: 'Portugal x Nike 04/06',
     size: ' MEDIUM',
-    price: 'R1199.99',
+    price: 'R1099.99',
     available: true,
     images: [
       '/portugal-17.webp',
@@ -48,7 +48,7 @@ const products = [
   {
     name: 'Arsenal O2 x Nike 02/04',
     size: ' MEDIUM',
-    price: 'R1199.99',
+    price: 'R1099.99',
     available: true,
     images: [
       '/arsenal-02.webp',
@@ -61,7 +61,7 @@ const products = [
   {
     name: 'Arsenal x Adidas 91/93',
     size: ' MEDIUM',
-    price: 'R1199.99',
+    price: 'R1099.99',
     available: true,
     images: [
       '/arsenal-jvc.webp',
@@ -97,7 +97,7 @@ const products = [
   {
     name: 'Germany x Adidas 04',
     size: 'MEDIUM',
-    price: 'R1199.99',
+    price: 'R1099.99',
     available: true,
     images: [
       '/germany-04.webp',

@@ -4,7 +4,7 @@ import products from "../data/products";
 const ShopPage = () => {
   
 
-  const whatsappNumber = '27676599565';
+  const whatsappNumber = '27603592072';
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hey%20there%20I'm%20interested%20in%20placing%20an%20order.`;
 
   return(
